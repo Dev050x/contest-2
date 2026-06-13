@@ -108,7 +108,7 @@ export class Orchestrator {
             stepId: readyStep.id,
             workflowId: result.workflowId,
             command: readyStep.command,
-            enqueuedAt: enqueuedAt++,
+            enqueuedAt: enqueuedAt++
           });
           state.stepState[readyStep.id].status = "QUEUED";
         }
